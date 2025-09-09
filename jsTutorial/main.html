@@ -1,95 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <title>Responsive Image and Text Component</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      padding: 20px;
-    }
-
-    .responsive-section {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 20px;
-    }
-
-    .responsive-image {
-      flex: 1 1 300px;
-      max-width: 500px;
-    }
-
-    .responsive-image img {
-      width: 100%;
-      height: auto;
-      border-radius: 8px;
-    }
-
-    .responsive-content {
-      flex: 1 1 300px;
-      max-width: 600px;
-    }
-
-    .responsive-content h2 {
-      font-size: 2rem;
-      margin-bottom: 10px;
-    }
-
-    .responsive-content p {
-      font-size: 1rem;
-      line-height: 1.5;
-      margin-bottom: 10px;
-    }
-
-    .responsive-content small {
-      color: #666;
-      font-size: 0.9rem;
-    }
-
-    @media (max-width: 768px) {
-      .responsive-section {
-        flex-direction: column;
-        text-align: center;
-      }
-
-      .responsive-content h2 {
-        font-size: 1.5rem;
-      }
-
-      .responsive-content p {
-        font-size: 1rem;
-      }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./main.css">
 </head>
+
 <body>
-
-  <div class="responsive-section">
-    <div class="responsive-image">
-      <img src="
-" alt="Placeholder Image">
+    <h1 id="head1">Dom demo by apna college</h1>
+    <h2 class="head2">Topic1: stater code </h5>
+    <p>lets learn dom concepts in detail</p>
+    <button id="btn">Submit</button>
+    <div>im a programer
+        <p>first i have to learn we technologies</p>
+        <ol>
+            <li>html</li>
+            <li>css</li>
+            <li>js</li>
+            <li>node.js</li>
+            <li>react.js</li>
+        </ol>
     </div>
-
-    <div class="responsive-content">
-      <h2>Welcome to My Portfolio</h2>
-      <p>
-        I’m a passionate web developer focused on creating responsive and user-friendly websites.
-        I enjoy turning ideas into interactive and visually appealing products.
-      </p>
-      <small>Design. Develop. Deliver.</small>
-    </div>
-  </div>
-
+    <script src="./fun.js"></script>
 </body>
+
 </html>

@@ -1,0 +1,19 @@
+#head1{
+    color: blanchedalmond;
+    background-color:brown;
+}
+#head2{
+    color:gold;
+
+}
+#btn{
+    background-color: blue;
+    color: whitesmoke;
+    padding: 2px;
+    border-radius: 3px;
+
+    border: 0px;
+}
+body{
+    background-color: pink;
+}
